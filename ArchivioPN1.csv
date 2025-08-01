@@ -1,0 +1,6 @@
+Nodo1,Nodo2,Peso,Marcatua
+p2,t1,1,1
+p1,t1,1,1
+p3,t2,1,1
+t2,p3,1,1
+t1,p3,1,1
